@@ -20,3 +20,6 @@ def test_seats_on(monkeypatch):
     response = client.get("/seats")
     assert response.status_code == 200
     assert response.json["seats"][0]["floor"] == 1
+
+def test_intentional_failure():
+    assert False, "Intentional release failure"
